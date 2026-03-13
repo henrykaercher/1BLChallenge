@@ -1,4 +1,4 @@
-#  My Solution to the 1 Billion Lines Challenge
+#  My Solution to the 1 Billion Rows Challenge
 
 ## Description
 
